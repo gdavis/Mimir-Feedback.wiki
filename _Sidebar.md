@@ -1,6 +1,7 @@
 ### Welcome
 * [Home](/gdavis/Mimir-Feedback/wiki)
-* [Report Bug](/gdavis/Mimir-Feedback/issues/new/choose)
+* [How to Report a Bug](/gdavis/Mimir-Feedback/issues/new/choose)
+* [How to Request a Feature](/gdavis/Mimir-Feedback/issues/new/choose)
 
 ### User Guides
 * [macOS](/gdavis/Mimir-Feedback/wiki)
