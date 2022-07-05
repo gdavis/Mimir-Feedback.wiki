@@ -1,2 +1,2 @@
 ### Help Guide
-[Home](/)
+[Home](/gdavis/Mimir-Feedback/wiki)
